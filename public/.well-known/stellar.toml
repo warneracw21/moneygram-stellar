@@ -1,0 +1,11 @@
+VERSION = "2.7.0"
+NETWORK_PASSPHRASE = "Test SDF Network ; September 2015"
+SIGNING_KEY = "GAZQWRXSVB5HVDISYKYTD4PK2GXRKPLL7XPJSRLFJAF6PUBQ7Y4DBY3D"
+ACCOUNTS = ["GAZQWRXSVB5HVDISYKYTD4PK2GXRKPLL7XPJSRLFJAF6PUBQ7Y4DBY3D"]
+WEB_AUTH_ENDPOINT = "https://extstellar.moneygram.com/stellaradapterservice/auth"
+
+[DOCUMENTATION]
+ORG_NAME = "YourApp Sandbox"
+ORG_URL = "https://<your-domain>"
+ORG_DESCRIPTION = "Non-custodial wallet integration for MoneyGram ramps."
+ORG_SUPPORT_EMAIL = "support@yourapp.dev"
